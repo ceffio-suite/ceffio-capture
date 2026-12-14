@@ -13,7 +13,7 @@
 # 3.12.16 (2026-11-05): this interpreter carries the fix of CVE-2026-115557,
 # which the image scan reported against 3.12.15 and which blocked the v0.8.4
 # image.
-FROM python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 # ffmpeg: muxing subtitles into the .webm (stream copy, no re-encode).
 RUN apt-get update \

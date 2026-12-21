@@ -5,6 +5,9 @@ aiortc==1.16.0
 websockets==17.4
 pydantic==2.14.4
 numpy==2.5.5
-av==17.1.0
+# av 19.1.0 : premier wheel qui embarque FFmpeg 9.1, où CVE-2026-135736 et
+# CVE-2026-135743 sont corrigées. av 17.1.0 embarque FFmpeg 8.1.1, que le
+# scan de v0.8.5 refuse (deux critiques avec correctif).
+av==19.1.0
 faster-whisper==1.2.1
 kubernetes==33.1.0
